@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="theme-color" content="#123b63"><title>Guia do Colaborador | Cleanmax</title>
+<style>
+:root{--navy:#123b63;--blue:#1769aa;--pale:#eaf3fb;--ink:#17212b;--muted:#526170;--line:#d8e1ea;--white:#fff;--gold:#ffd166}
+*{box-sizing:border-box}body{margin:0;background:#f3f6f9;color:var(--ink);font:18px/1.55 Arial,Helvetica,sans-serif}
+header{background:linear-gradient(135deg,var(--navy),#1d6597);color:#fff;padding:30px 18px 26px;text-align:center}
+header .brand{font-size:clamp(28px,7vw,42px);font-weight:900;letter-spacing:2px}header p{margin:8px auto 0;max-width:680px;font-size:18px}
+main{max-width:900px;margin:0 auto;padding:18px 14px 42px}.intro{background:#fff;border:2px solid var(--line);border-radius:16px;padding:18px;margin:0 0 18px}.intro strong{color:var(--navy)}
+nav{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:10px;margin:16px 0 22px}
+nav button{border:0;border-radius:14px;background:var(--navy);color:#fff;padding:15px 10px;font-size:17px;font-weight:700;min-height:76px;cursor:pointer;box-shadow:0 2px 5px #0001}
+nav button:focus-visible,button:focus-visible{outline:4px solid var(--gold);outline-offset:3px}nav button[aria-pressed="true"]{background:#1769aa;box-shadow:inset 0 0 0 3px #fff}
+section.topic{display:none;background:#fff;border:1px solid var(--line);border-radius:16px;padding:20px;margin:0 0 16px;box-shadow:0 3px 12px #18344b0b}section.topic.active{display:block}
+h2{color:var(--navy);font-size:26px;line-height:1.2;margin:0 0 14px}h3{font-size:20px;color:var(--blue);margin:20px 0 6px}
+.big{font-size:22px;font-weight:800;color:var(--navy)}.callout{background:var(--pale);border-left:6px solid var(--blue);padding:13px 15px;border-radius:8px;margin:14px 0}
+ul,ol{padding-left:24px}li{margin:8px 0}.steps{counter-reset:step;list-style:none;padding:0}.steps li{counter-increment:step;padding:10px 10px 10px 48px;position:relative;background:#f5f8fb;border-radius:10px;margin:9px 0}.steps li:before{content:counter(step);position:absolute;left:12px;top:10px;background:var(--blue);color:white;border-radius:50%;width:27px;height:27px;text-align:center;font-weight:bold;line-height:27px}
+.tag{display:inline-block;background:#e8f2fa;color:var(--navy);padding:4px 9px;border-radius:20px;font-weight:bold;font-size:15px}.contact{font-weight:700;overflow-wrap:anywhere}footer{text-align:center;color:var(--muted);font-size:14px;padding:10px 16px 28px}.small{font-size:15px;color:var(--muted)}.back{display:inline-block;margin-top:14px;border:2px solid var(--blue);background:white;color:var(--navy);padding:10px 14px;border-radius:10px;font-weight:bold;cursor:pointer}
+.listen{display:block;width:100%;margin:0 0 16px;border:0;border-radius:12px;background:var(--blue);color:#fff;font-size:19px;font-weight:700;min-height:56px;padding:12px 14px;cursor:pointer;box-shadow:0 2px 5px #0002}.listen[aria-pressed="true"]{background:#b3261e}.listen:focus-visible{outline:4px solid var(--gold);outline-offset:3px}
+@media print{.listen{display:none!important}}
+@media(min-width:650px){nav{grid-template-columns:repeat(3,minmax(0,1fr))}main{padding-top:24px}}
+@media print{body{background:#fff;font-size:12pt}header{background:#fff;color:#000;border-bottom:2px solid #123b63}nav,.back{display:none!important}section.topic{display:block!important;box-shadow:none;break-inside:avoid;margin-bottom:12px}.intro{border:1px solid #777}}
+</style></head>
+<body>
+<header><div class="brand">CLEANMAX</div><p><strong>GUIA DO COLABORADOR</strong><br>Tudo o que você precisa saber para o seu dia a dia.</p></header>
+<main>
+<div class="intro"><strong>Olá! Este guia é para você.</strong><br>Toque em um assunto abaixo para ler. Você pode abrir pelo celular quando quiser. Em cada assunto tem um botão <strong>🔊 Ouvir</strong> para escutar a explicação. <span class="tag">Sem senha • É só abrir</span></div>
+<nav aria-label="Assuntos do guia">
+<button type="button" data-target="pagamento" aria-pressed="true">💰 Salário</button>
+<button type="button" data-target="beneficios" aria-pressed="false">🍽️ VR e VA</button>
+<button type="button" data-target="transporte" aria-pressed="false">🚌 Vale-transporte</button>
+<button type="button" data-target="ponto" aria-pressed="false">⏰ Como marcar o ponto</button>
+<button type="button" data-target="atestados" aria-pressed="false">🩺 Atestados e declarações</button>
+<button type="button" data-target="conduta" aria-pressed="false">👕 Regras no trabalho</button>
+<button type="button" data-target="rh" aria-pressed="false">🙋 Falar com o RH</button>
+</nav>
+<section class="topic active" id="pagamento"><h2>💰 Salário</h2><button type="button" class="listen" aria-pressed="false">🔊 Ouvir esta explicação</button><p class="big">Você recebe até o 5º dia útil do mês seguinte.</p><ul><li>O dinheiro cai na sua <strong>conta salário do Banco do Brasil</strong>.</li><li>Veja se os seus dados do banco estão certos.</li><li>Veja também o seu holerite (papel que mostra quanto você recebeu e os descontos).</li><li>Ficou com dúvida? Fale com o seu supervisor. Ele leva a sua dúvida para o RH.</li></ul><div class="callout">Exemplo: o salário de abril cai até o 5º dia útil de maio.</div></section>
+<section class="topic" id="beneficios"><h2>🍽️ VR e VA</h2><button type="button" class="listen" aria-pressed="false">🔊 Ouvir esta explicação</button><h3>VR — Vale-refeição</h3><p class="big">R$ 21,80 por dia trabalhado.</p><ul><li>O dinheiro cai no cartão VR Benefícios até o 5º dia útil do mês seguinte.</li><li>Cartão novo: pode demorar até 5 dias a mais.</li><li>Perdeu o cartão ou foi roubado? Peça um novo direto na empresa do cartão (a operadora).</li><li>O cartão novo custa R$ 9,00. Esse valor é descontado do seu salário.</li></ul><h3>VA — Vale-alimentação</h3><p class="big">R$ 151,91 por mês.</p><ul><li>O dinheiro cai no cartão até o dia 20 do mês seguinte.</li><li>Para receber, você precisa:<br>• trabalhar pelo menos 15 dias no mês;<br>• não ter falta sem justificativa.</li><li>Cartão novo: pode demorar até 5 dias a mais.</li><li>Cartão novo (2ª via) custa R$ 9,00, descontado do seu salário.</li></ul><div class="callout"><strong>Atenção:</strong> os valores e as regras podem mudar. Confirme com o RH se está tudo certo para o seu caso.</div></section>
+<section class="topic" id="transporte"><h2>🚌 Vale-transporte</h2><button type="button" class="listen" aria-pressed="false">🔊 Ouvir esta explicação</button><ul><li>Você faz o pedido na primeira sexta-feira depois que começar a trabalhar.</li><li>O primeiro crédito demora o tempo que a empresa de transporte levar.</li><li>Depois, o crédito cai todo mês, conforme o calendário da empresa de transporte.</li><li>O que você não usar fica no cartão. Pode ser considerado no mês seguinte.</li></ul><h3>Mudou de endereço ou de caminho?</h3><ol class="steps"><li>Avise o seu supervisor.</li><li>Diga o endereço, as linhas, as empresas de transporte e o valor das passagens que você usa.</li><li>Se mudou de endereço, entregue um comprovante de residência em seu nome, dos últimos 3 meses.</li></ol><p>Já tem cartão de transporte ligado ao seu CPF? Então o crédito pode cair nele normalmente. Perdeu ou roubaram o cartão? Peça um novo na empresa do cartão.</p></section>
+<section class="topic" id="ponto"><h2>⏰ Como marcar o ponto</h2><button type="button" class="listen" aria-pressed="false">🔊 Ouvir esta explicação</button><p>Você marca o ponto 4 vezes por dia:</p><ol class="steps"><li><strong>Entrada:</strong> quando começa a trabalhar.</li><li><strong>Saída para o intervalo:</strong> quando sai para o descanso.</li><li><strong>Volta do intervalo:</strong> quando volta do descanso.</li><li><strong>Saída:</strong> quando termina o dia de trabalho.</li></ol><div class="callout"><strong>Espere aparecer:</strong> “Ponto registrado com sucesso”.</div><h3>Marcar pelo aplicativo Nexti</h3><ul><li>Baixe o aplicativo Nexti na loja do seu celular.</li><li>Empresa: preencha como você foi orientado.</li><li>Usuário: o seu CPF.</li><li>Senha no primeiro acesso: os 4 primeiros números do seu CPF.</li><li>Só use o aplicativo se a empresa mandar e explicar como.</li></ul><h3>Não conseguiu marcar?</h3><ul><li>Se o local tem relógio de ponto mecânico, use só ele.</li><li>Se não tem aparelho, preencha a folha de ponto como foi orientado.</li><li>Não faça rasuras na folha.</li><li>Se o aparelho não reconhece a sua digital, avise o seu supervisor ou gestor.</li></ul></section>
+<section class="topic" id="atestados"><h2>🩺 Atestados e declarações</h2><button type="button" class="listen" aria-pressed="false">🔊 Ouvir esta explicação</button><h3>Atestado médico</h3><ul><li>Entregue ou envie em até <strong>48 horas depois que o médico der</strong> o atestado.</li><li>Mande uma foto bem nítida para o seu supervisor ou para o e-mail <span class="contact">atestados.cleanmax@outlook.com</span>.</li><li>Entregue o papel original ao RH.</li><li>Atestado dado na sexta ou no sábado: entregue na segunda-feira seguinte.</li></ul><div class="callout"><strong>Endereço do RH:</strong><br>Rua Vespasiano, 104 – Vila Romana – São Paulo/SP<br><strong>Horário:</strong> segunda a quinta, das 7h às 17h; sexta, das 7h às 16h.</div><h3>Declaração (médica, da escola ou da eleição)</h3><ul><li>Mande uma foto para o seu supervisor, por WhatsApp ou e-mail.</li><li>Entregue o papel no seu posto de trabalho, como foi orientado. Assim o seu ponto pode ser ajustado.</li></ul><p class="small">O RH confere cada atestado conforme as regras da convenção coletiva. Se tiver dúvida, fale com o seu supervisor.</p></section>
+<section class="topic" id="conduta"><h2>👕 Regras no trabalho</h2><button type="button" class="listen" aria-pressed="false">🔊 Ouvir esta explicação</button><p>Para o trabalho ser seguro e respeitoso para todos:</p><ul><li>Chegue no horário e cumpra a sua escala.</li><li>Use uniforme, crachá e equipamentos de proteção (EPIs).</li><li>Respeite colegas, supervisores e clientes.</li><li>Faça as suas tarefas como você foi ensinado.</li><li>Teve algum problema? Avise o seu supervisor.</li></ul><h3>O que pode dar advertência ou outra medida?</h3><p>A empresa pode analisar estes casos: faltar sem justificativa, chegar atrasado sem justificativa, não seguir as orientações, brigar ou discutir, não usar uniforme ou EPI e não fazer as tarefas.</p><div class="callout">Cada caso é analisado de acordo com a sua gravidade, respeitando a lei e as regras do trabalho.</div></section>
+<section class="topic" id="rh"><h2>🙋 Como falar com o RH</h2><button type="button" class="listen" aria-pressed="false">🔊 Ouvir esta explicação</button><p>Quer tirar uma dúvida ou pedir alguma coisa?</p><ol class="steps"><li>Converse com o seu líder, encarregado ou supervisor.</li><li>Conte o que aconteceu e diga os seus dados (nome e CPF, por exemplo).</li><li>Ele vai enviar o seu pedido para o RH.</li><li>Espere a resposta e confirme que recebeu.</li></ol><div class="callout">Os pedidos são enviados ao RH do 6º dia útil até o dia 20 de cada mês.</div><p>Guarde os papéis e comprovantes do seu pedido.</p></section>
+<div class="small">Este guia traz orientações gerais. Se tiver dúvida, fale com o seu supervisor ou com o RH.</div>
+</main><footer> CLEANMAX • Guia do Colaborador • Use sempre a versão mais nova que a empresa disponibilizar.</footer>
+<script>
+const buttons=[...document.querySelectorAll('nav button')];const sections=[...document.querySelectorAll('section.topic')];
+function show(id){sections.forEach(s=>s.classList.toggle('active',s.id===id));buttons.forEach(b=>b.setAttribute('aria-pressed',String(b.dataset.target===id)));const target=document.getElementById(id);if(target)target.scrollIntoView({behavior:'smooth',block:'start'});}
+buttons.forEach(b=>b.addEventListener('click',()=>show(b.dataset.target)));
+
+(function(){
+const lbl='🔊 Ouvir esta explicação';
+const bts=[...document.querySelectorAll('.listen')];
+let current=null,audio=null;
+function reset(){bts.forEach(b=>{b.setAttribute('aria-pressed','false');b.textContent=lbl;});current=null;}
+function stop(){if(audio){audio.pause();audio=null;}reset();}
+bts.forEach(btn=>btn.addEventListener('click',()=>{
+ if(current===btn){stop();return;}
+ stop();
+ const id=btn.closest('section').id;
+ current=btn;btn.setAttribute('aria-pressed','true');btn.textContent='⏹ Parar o áudio';
+ const a=new Audio('audio/'+id+'.mp3');audio=a;
+ a.onended=()=>{if(audio===a){audio=null;reset();}};
+ a.onerror=()=>{if(audio===a){audio=null;reset();alert('Não foi possível tocar o áudio. Verifique a internet e tente de novo.');}};
+ a.play().catch(()=>{if(audio===a){audio=null;reset();}});
+}));
+document.querySelectorAll('nav button').forEach(b=>b.addEventListener('click',stop));
+window.addEventListener('pagehide',stop);
+})();
+</script></body></html>
